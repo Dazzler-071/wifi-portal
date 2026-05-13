@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+    <title>DAZZLER WIFI LOGIN</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>DAZZLER WIFI</h1>
+
+        <p class="subtitle">
+            Fast • Reliable • Unlimited
+        </p>
+
+        <!-- Instructions -->
+        <div class="instructions">
+
+            <h2>How To Purchase</h2>
+
+            <p>1. Tap on a package below</p>
+
+            <p>2. Enter your phone number</p>
+
+            <p>3. Confirm STK Push</p>
+
+            <p>4. Enjoy your internet</p>
+
+        </div>
+
+        <!-- Cards -->
+        <div class="card-container">
+
+            <div class="card" data-package="1 Hour - Ksh 20">
+                <h3>1 Hour</h3>
+                <p>Ksh 25</p>
+            </div>
+
+            <div class="card" data-package="2 Hours - Ksh 30">
+                <h3>2 Hours</h3>
+                <p>Ksh 30</p>
+            </div>
+
+            <div class="card" data-package="3 Hours - Ksh 40">
+                <h3>3 Hours</h3>
+                <p>Ksh 40</p>
+            </div>
+
+            <div class="card" data-package="4 Hours - Ksh 50">
+                <h3>4 Hours</h3>
+                <p>Ksh 50</p>
+            </div>
+
+        </div>
+
+        <!-- WhatsApp -->
+        <p class="support">
+            Need help?
+            <a href="https://wa.me/254758365650">
+                Contact Support
+            </a>
+        </p>
+
+    </div>
+
+    <!-- Modal -->
+    <div class="modal" id="modal">
+
+        <div class="modal-content">
+
+            <span class="close" id="closeBtn">&times;</span>
+
+            <h2 id="packageTitle"></h2>
+
+            <form id="paymentForm">
+
+                <input
+                type="tel"
+                id="phone"
+                placeholder="Enter M-Pesa Number"
+                required>
+
+                <button type="submit">
+                    Pay Now
+                </button>
+
+            </form>
+
+            <p id="status"></p>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
